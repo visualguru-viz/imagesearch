@@ -1,0 +1,8 @@
+gradio>=3.61
+numpy<2.0
+pillow>=10.0
+torch>=2.0
+torchvision>=0.15
+timm>=0.9
+ultralytics>=8.0
+scikit-learn>=1.3
